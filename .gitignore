@@ -6,3 +6,4 @@ tools/portfolio-status.json
 # Personal Claude Code files (never commit)
 .claude/settings.local.json
 CLAUDE.local.md
+.claude/launch.json
